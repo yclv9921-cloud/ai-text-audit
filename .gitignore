@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+*.log
+
+# Downloaded models (large)
+models/
+
+# Raw source data and caches
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+data/cache/*
+!data/cache/.gitkeep
+!data/cache/README.md
+
+# Local test outputs
+tests/tmp/

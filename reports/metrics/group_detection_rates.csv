@@ -1,0 +1,11 @@
+﻿method,group,n,mean_ai_probability,median_ai_probability,detection_rate
+hellosimple,chatgpt,20,0.9999,0.9999,1.0
+hellosimple,human,20,0.0001,0.0,0.0
+hellosimple,qwen,20,0.997,0.9999,1.0
+hellosimple,qwen_deai,20,0.9039,0.9999,0.9
+hellosimple,qwen_paraphrase,20,0.899,0.9999,0.9
+mokawa,chatgpt,20,0.8726,0.9981,0.85
+mokawa,human,20,0.0457,0.0063,0.05
+mokawa,qwen,20,0.9462,0.9997,0.95
+mokawa,qwen_deai,20,0.9909,0.9997,1.0
+mokawa,qwen_paraphrase,20,0.9922,0.9997,1.0

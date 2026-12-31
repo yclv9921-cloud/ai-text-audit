@@ -1,0 +1,10 @@
+ollama>=0.4
+torch>=2.2
+transformers>=5.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+requests>=2.31
+tabulate>=0.9

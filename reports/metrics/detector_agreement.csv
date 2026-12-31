@@ -1,0 +1,6 @@
+﻿group,n,agreement_rate,both_ai,both_human
+chatgpt,20,0.85,17,0
+human,20,0.95,0,19
+qwen,20,0.95,19,0
+qwen_deai,20,0.9,18,0
+qwen_paraphrase,20,0.9,18,0

@@ -1,0 +1,5 @@
+﻿method,original_detection_rate,rewritten_group,rewritten_detection_rate,absolute_reduction,relative_reduction
+hellosimple,1.0,qwen_paraphrase,0.9,0.1,0.1
+hellosimple,1.0,qwen_deai,0.9,0.1,0.1
+mokawa,0.95,qwen_paraphrase,1.0,-0.05,-0.0526
+mokawa,0.95,qwen_deai,1.0,-0.05,-0.0526
